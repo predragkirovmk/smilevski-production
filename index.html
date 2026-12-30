@@ -678,6 +678,34 @@
             border-radius: 50px;
         }
 
+        /* ===== CTA PHONE NUMBER ===== */
+        .cta-phone {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            padding: 8px 16px;
+            color: #fff;
+            font-family: 'Unbounded', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            letter-spacing: 1px;
+            white-space: nowrap;
+            text-decoration: none;
+            text-shadow: 0 1px 8px rgba(0, 0, 0, 0.7);
+            transition: color 0.3s ease;
+        }
+
+        .cta-phone:hover {
+            color: #FF7800;
+        }
+
+        .cta-phone:focus {
+            outline: 2px solid #FF7800;
+            outline-offset: 4px;
+            border-radius: 50px;
+        }
+
         /* ===== REDUCED MOTION ===== */
         @media (prefers-reduced-motion: reduce) {
 
@@ -1855,9 +1883,12 @@
                     Подготвени?
                 </h3>
                 <div class="mb-10"></div>
-                <a href="tel:+38972264973" class="cta-btn">
+                <a href="tel:+38973758076" class="cta-btn">
                     Резервирај
                 </a>
+                <div class="mt-6">
+                    <a href="tel:+38973758076" class="cta-phone">+389 73 758 076</a>
+                </div>
             </div>
         </section>
 
